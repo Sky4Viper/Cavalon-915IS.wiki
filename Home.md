@@ -1,6 +1,6 @@
-Welcome to the Cavalon-915IS wiki!
+# Standard operating procedures (in-game)
 
-## **Start And Take Off**
+<b> **Start And Take Off**
 
 1. Turn Master key On
 2. Turn Strobe/Nav lights On
@@ -15,7 +15,7 @@ Welcome to the Cavalon-915IS wiki!
 10. Use the stick to slowly pull up and fly
 
 
-## **Landing**
+<b> **Landing**
 
 1. Reduce power to 1/4
 2. Wait to slow down. Don't force forward pitch.
@@ -24,20 +24,19 @@ Welcome to the Cavalon-915IS wiki!
 5. Touch down and wait rotor to slow down somewhat.
 6. Pull the stick full back to use rotor to slow down.
 
+<b> **Good to know**
 
-## **Good to know**
-
-The rotor accelerates faster the more you pull the stick
-This aircraft doesn't stall, but the rotor can slow down.
-The rotor rpm should be kept over 450...
-Max rotor rpm 600 or 3-G. Max speed 90kts.
+The rotor accelerates faster the more you pull the stick<br>
+This aircraft doesn't stall, but the rotor can slow down.<br>
+The rotor rpm should be kept over 450...<br>
+Max rotor rpm 600 or 3-G. Max speed 110kts.<br>
 
 
 ## **Warning!**
-Give some left stick at takeoff to counter prop inertia.
-Avoid sudden movements. This can cause Pilot Induced Oscillation (PIO).
-Never force forward pitch. This can cause negative G.
-Use throttle first, stick later.
-Avoid flying at zero G! It is dangerous!
-Negative and zero G can cause a Power Pushover (PPO).
+Move the stick left at takeoff to counter prop inertia.<br>
+Avoid sudden movements. This can cause Pilot Induced Oscillation (PIO).<br>
+Never force forward pitch. This can cause negative G.<br>
+Use throttle first, stick later.<br>
+Avoid flying at zero G! It is dangerous!<br>
+Negative and zero G can cause a Power Pushover (PPO).<br>
 Avoid adjusting Propeller pitch in big steps (mouse clicks cycle pitch min-med-high) use mouse wheel for minor increments

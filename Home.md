@@ -21,7 +21,7 @@
 2. Wait to slow down. Don't force forward pitch.
 3. When you slow down to 40-50 pitch down and hold ~50kt
 4. Over the runway round off then reduce power and pitch up a little
-5. Touch down and wait rotor to slow down somewhat.
+5. Touch down and wait for rotor to slow down somewhat.
 6. Pull the stick full back to use rotor to slow down.
 
 <b> **Good to know**
